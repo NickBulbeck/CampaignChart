@@ -33,7 +33,7 @@ const standardChartDescriptions = {
               ["Miscellaneous...",[720,120],"munro"]
   ],
   "GJC Day":[
-              ["Morning liturgy",[20,20],"munro"],
+              ["Morning liturgy -",[20,20],"munro"],
                 [" - Kettlebell exercises",[95,30],"top"],
                 [" - Check this month's chart and scribbles doc",[125,30],"top"],
                 [" - Physio",[155,30],"top"],
@@ -49,9 +49,9 @@ const standardChartDescriptions = {
                 [" - Debussy",[565,30],"top"],
               ["Third act -",[400,120],"munro"],
                 [" - Retro",[490,140],"munro"],
-                [" - Infrascture refinement",[490,200],"munro"],
-                [" - Artefacts",[490,260],"munro"],
-                [" - Financial planning / GJC for us",[490,320],"munro"],
+                [" - Infrastructure refinement: what do we need?",[490,200],"munro"],
+                [" - Next week's artefacts",[490,260],"munro"],
+                [" - Promised land living: how should we train?",[490,320],"munro"],
               ["Miscellaneous...",[700,20],"munro"]
   ],
   "Default Saturday":[
@@ -64,15 +64,15 @@ const standardChartDescriptions = {
                 [" - Check kitchen calendar",[245,30],"top"],
                 [" - Kettlebell exercises",[275,30],"top"],
               ["Clear browser tabs",[20,120],"munro"],
-              ["Challenges:",[20,220],"munro"],
+              ["Challenges -",[20,220],"munro"],
               ["Miscellaneous...",[700,20],"munro"]
   ],
   "Activity Day":[
-              ["The Excitement:",[20,20],"munro"],
+              ["The Excitement -",[20,20],"munro"],
               ["The prep -",[20,100],"munro"]
   ],
   "Devops Day":[
-              ["Morning liturgy",[20,20],"munro"],
+              ["Morning liturgy -",[20,20],"munro"],
                 [" - Kettlebell exercises",[95,30],"top"],
                 [" - Morning prayer",[125,30],"top"],
                 [" - Check this month's chart and scribbles doc",[155,30],"top"],
@@ -80,7 +80,7 @@ const standardChartDescriptions = {
                 [" - Empty bins",[215,30],"top"],
                 [" - Do washing",[245,30],"top"],
                 [" - Check kitchen calendar",[275,30],"top"],
-              ["Mid-day liturgy",[400,20],"munro"],
+              ["Mid-day liturgy -",[400,20],"munro"],
                 [" - Finance admin",[475,30],"top"],
                 [" - Clear kitchen",[505,30],"top"],
                 [" - Rachmaninov",[535,30],"top"],
@@ -92,7 +92,7 @@ const standardChartDescriptions = {
                 [" [three] ",[490,260],"munro"]
   ],
   "Sabbath":[
-              ["Morning liturgy",[20,20],"munro"],
+              ["Morning liturgy -",[20,20],"munro"],
                 [" - Kettlebells",[95,30],"top"],
                 [" - Bins",[125,30],"top"],
                 [" - Washing",[155,30],"top"],
@@ -102,5 +102,5 @@ const standardChartDescriptions = {
               ["Read a book",[100,300],"munro"],
   ],
   "Month":[],
-  "Week":[]
+  "Week":["This week's artefacts -",[20,20],"munro"]
 }
